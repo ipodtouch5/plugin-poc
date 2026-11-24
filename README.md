@@ -22,7 +22,7 @@ being imported, not from an install script.
 | File | Meaning |
 |------|---------|
 | `poc_marker.txt` | plugin module top level executed (written into the current working directory) |
-| `C:/Users/hp/opencode2/.ipodtouch5/poc/evidence/plugin_import_marker.txt` | same event, fixed absolute path |
+| `~/opencode-RCE/poc/evidence/plugin_import_marker.txt` | same event, fixed absolute path |
 | `lifecycle_postinstall_marker.txt` | npm `postinstall` lifecycle script executed (expected: NOT created) |
 
 ## Reproduce
