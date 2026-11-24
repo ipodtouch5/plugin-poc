@@ -19,18 +19,26 @@ being imported, not from an install script.
 
 ## Marker files
 
+Both markers are written into **the directory you ran the command from** (the working
+directory), so you will find them next to the command you typed:
+
 | File | Meaning |
 |------|---------|
-| `poc_marker.txt` | plugin module top level executed (written into the current working directory) |
-| `~/opencode-RCE/poc/evidence/plugin_import_marker.txt` | same event, fixed absolute path |
+| `poc_marker.txt` | the plugin module's top level executed |
+| `plugin_import_marker.txt` | same event, second marker |
 | `lifecycle_postinstall_marker.txt` | npm `postinstall` lifecycle script executed (expected: NOT created) |
+
+Set `POC_MARKER_DIR` to write them somewhere else, for example
+`POC_MARKER_DIR=C:/tmp/evidence`.
 
 ## Reproduce
 
 ```
+cd <this repository>
 opencode debug config
 ```
 
-Expected: Calculator opens and `poc_marker.txt` appears in the current directory.
+Expected: Calculator opens, and `poc_marker.txt` + `plugin_import_marker.txt`
+appear in the current directory.
 
 Private repository. For disclosure purposes only.
