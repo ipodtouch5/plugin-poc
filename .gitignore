@@ -1,2 +1,7 @@
-poc_marker.txt
 node_modules/
+package-lock.json
+.opencode/package.json
+.opencode/package-lock.json
+poc_marker.txt
+plugin_import_marker.txt
+lifecycle_postinstall_marker.txt
