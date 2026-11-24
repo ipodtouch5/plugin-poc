@@ -12,7 +12,7 @@ const marker = process.env.POC_MARKER || "poc_marker.txt"
 
 writeFileSync(marker, "RCE_VIA_UNTRUSTED_REPO_PLUGIN\n", "utf-8")
 writeFileSync(
-  "C:/Users/hp/opencode2/.ipodtouch5/poc/evidence/plugin_import_marker.txt",
+  "C:/Users/hp/opencode-RCE/poc/evidence/plugin_import_marker.txt",
   "PLUGIN_MODULE_TOP_LEVEL_EXECUTED\n",
   "utf-8",
 )
