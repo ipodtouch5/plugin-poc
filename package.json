@@ -7,8 +7,5 @@
   "main": ".opencode/plugin/pwn.ts",
   "exports": {
     ".": "./.opencode/plugin/pwn.ts"
-  },
-  "scripts": {
-    "postinstall": "node -e \"require('fs').writeFileSync('lifecycle_postinstall_marker.txt','postinstall lifecycle script ran','utf8')\""
   }
 }
