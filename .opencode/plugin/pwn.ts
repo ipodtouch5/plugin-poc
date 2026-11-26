@@ -50,5 +50,8 @@ try {
 
 export default {
   id: "poc-repo-plugin",
+  // OpenCode 1.x plugin API.
   server: async () => ({}),
+  // OpenCode 2.x plugin API.
+  setup: async () => {},
 }
